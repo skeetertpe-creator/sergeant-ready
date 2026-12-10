@@ -1,0 +1,17 @@
+{
+  "name": "Sergeant Ready — NJ Title 2C",
+  "short_name": "Sergeant Ready",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f0f3f7",
+  "theme_color": "#10243c",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
